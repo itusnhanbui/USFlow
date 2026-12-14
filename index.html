@@ -1507,10 +1507,13 @@
       color: var(--text-muted);
     }
 
+    .grade-pill.grade-Aplus { background: #059669; color: #FFFFFF; }
     .grade-pill.grade-A { background: #10B981; color: #FFFFFF; }
-    .grade-pill.grade-B { background: #0B57D0; color: #FFFFFF; }
+    .grade-pill.grade-Bplus { background: #0B57D0; color: #FFFFFF; }
+    .grade-pill.grade-B { background: #2563EB; color: #FFFFFF; }
     .grade-pill.grade-C { background: #F59E0B; color: #FFFFFF; }
-    .grade-pill.grade-D { background: #F97316; color: #FFFFFF; }
+    .grade-pill.grade-Dplus { background: #F97316; color: #FFFFFF; }
+    .grade-pill.grade-D { background: #EA580C; color: #FFFFFF; }
     .grade-pill.grade-F { background: #EF4444; color: #FFFFFF; }
     .grade-pill.grade-DK { background: #64748B; color: #FFFFFF; }
 
@@ -5205,7 +5208,7 @@
                 <!-- 3 Geometric Stats Cards (Credits Ring, GPA Ring, 3 Sub-condition Pills) -->
                 <div class="metrics-bento">
                   <!-- Ring 1: 138 Credits Progress -->
-                  <div class="metric-tile metric-tile-ring" title="Tổng tín chỉ chuyên môn tích lũy đạt (≥ 4.0) / 138 TC; không tính GDTC, GDQP-AN và Ngoại ngữ">
+                  <div class="metric-tile metric-tile-ring" title="Tổng tín chỉ chuyên môn tích lũy đạt (≥ 5.0) / 138 TC; không tính GDTC, GDQP-AN và Ngoại ngữ">
                     <div class="metric-main">
                       <svg class="ring-svg" viewBox="0 0 72 72">
                         <circle class="ring-bg" cx="36" cy="36" r="28"></circle>
@@ -5577,7 +5580,7 @@
               <button class="filter-chip" data-status="DA_XONG" title="Đã hoàn thành">● Đạt</button>
               <button class="filter-chip" data-status="DANG_HOC" title="Đang học">◐ Đang học</button>
               <button class="filter-chip" data-status="CHUA_HOC" title="Chưa học">○ Chưa</button>
-              <button class="filter-chip" data-status="FAILED" title="Điểm học phần dưới 4.0">✕ Rớt môn</button>
+              <button class="filter-chip" data-status="FAILED" title="Điểm học phần dưới 5.0">✕ Rớt môn</button>
               <button class="filter-chip" data-status="LOCKED" title="Đang bị khóa do chưa đạt học phần tiên quyết">🔒 Khóa</button>
             </div>
           </div>
@@ -5634,7 +5637,7 @@
               <div class="box-head">
                 <div>
                   <div class="box-title">🗓️ Thời khóa biểu tuần</div>
-                  <span id="ttCampusSubtitle" class="tt-subtitle-chip">Linh Trung · 10 tiết · Sáng & chiều</span>
+                  <span id="ttCampusSubtitle" class="tt-subtitle-chip">Linh Trung · 10 tiết · Sáng & chiều (Đ.6.7b QĐ 1175)</span>
                 </div>
                 <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
                   <span id="ttConflictBadge" class="sem-tc-pill">✓ 0 Trùng lịch</span>
@@ -5769,16 +5772,16 @@
                 </div>
                 <div class="grade-target-grid">
                   <div class="event-pill-card grade-target-card">
-                    <span class="grade-target-lbl" style="color:var(--text-muted)">ĐẠT • 4.0</span>
+                    <span class="grade-target-lbl" style="color:var(--text-muted)">ĐẠT (C) • 5.0</span>
                     <span id="needForD" class="mono grade-target-val">0.0</span>
                   </div>
                   <div class="event-pill-card grade-target-card">
-                    <span class="grade-target-lbl" style="color:var(--accent-primary)">B • 7.0</span>
-                    <span id="needForB" class="mono grade-target-val">5.8</span>
+                    <span class="grade-target-lbl" style="color:var(--accent-primary)">A • 8.0</span>
+                    <span id="needForB" class="mono grade-target-val">7.8</span>
                   </div>
                   <div class="event-pill-card grade-target-card">
-                    <span class="grade-target-lbl" style="color:var(--status-done)">A • 8.5</span>
-                    <span id="needForA" class="mono grade-target-val">8.8</span>
+                    <span class="grade-target-lbl" style="color:var(--status-done)">A+ • 9.0</span>
+                    <span id="needForA" class="mono grade-target-val">9.8</span>
                   </div>
                 </div>
               </div>
@@ -6063,36 +6066,36 @@
     const TIMETABLE_CAMPUSES = {
       'linh-trung': {
         name: 'Linh Trung',
-        subtitle: '10 tiết · Sáng & chiều',
+        subtitle: '10 tiết · Sáng & chiều (Đ.6.7b QĐ 1175)',
         periods: [
           { number: 1, time: '7:30–8:20', session: 'Sáng' },
           { number: 2, time: '8:20–9:10', session: 'Sáng' },
-          { number: 3, time: '9:10–10:00', session: 'Sáng' },
-          { number: 4, time: '10:10–11:00', session: 'Sáng', breakBefore: 'Nghỉ 10′' },
-          { number: 5, time: '11:00–11:50', session: 'Sáng' },
-          { number: 6, time: '12:40–13:30', session: 'Chiều' },
-          { number: 7, time: '13:30–14:20', session: 'Chiều' },
-          { number: 8, time: '14:20–15:10', session: 'Chiều' },
-          { number: 9, time: '15:20–16:10', session: 'Chiều' },
-          { number: 10, time: '16:10–17:00', session: 'Chiều' }
+          { number: 3, time: '9:20–10:10', session: 'Sáng', breakBefore: 'Nghỉ 10′' },
+          { number: 4, time: '10:10–11:00', session: 'Sáng' },
+          { number: 5, time: '11:10–12:00', session: 'Sáng', breakBefore: 'Nghỉ 10′' },
+          { number: 6, time: '12:30–13:20', session: 'Chiều' },
+          { number: 7, time: '13:20–14:10', session: 'Chiều' },
+          { number: 8, time: '14:20–15:10', session: 'Chiều', breakBefore: 'Nghỉ 10′' },
+          { number: 9, time: '15:10–16:00', session: 'Chiều' },
+          { number: 10, time: '16:10–17:00', session: 'Chiều', breakBefore: 'Nghỉ 10′' }
         ]
       },
       'nguyen-van-cu': {
         name: '227 Nguyễn Văn Cừ',
-        subtitle: '15 tiết · Sáng, chiều & tối',
+        subtitle: '15 tiết · Sáng, chiều & tối (Đ.6.7a QĐ 1175)',
         periods: [
-          { number: 1, time: '7:00–7:50', session: 'Sáng' },
-          { number: 2, time: '7:50–8:40', session: 'Sáng' },
-          { number: 3, time: '8:40–9:30', session: 'Sáng' },
-          { number: 4, time: '9:40–10:30', session: 'Sáng', breakBefore: 'Nghỉ 10′' },
-          { number: 5, time: '10:30–11:20', session: 'Sáng' },
-          { number: 6, time: '11:20–12:10', session: 'Sáng' },
-          { number: 7, time: '12:50–13:40', session: 'Chiều' },
-          { number: 8, time: '13:40–14:30', session: 'Chiều' },
-          { number: 9, time: '14:30–15:20', session: 'Chiều' },
-          { number: 10, time: '15:30–16:20', session: 'Chiều', breakBefore: 'Nghỉ 10′' },
-          { number: 11, time: '16:20–17:10', session: 'Chiều' },
-          { number: 12, time: '17:10–18:00', session: 'Chiều' },
+          { number: 1, time: '6:40–7:30', session: 'Sáng' },
+          { number: 2, time: '7:30–8:20', session: 'Sáng' },
+          { number: 3, time: '8:30–9:20', session: 'Sáng', breakBefore: 'Nghỉ 10′' },
+          { number: 4, time: '9:20–10:10', session: 'Sáng' },
+          { number: 5, time: '10:20–11:10', session: 'Sáng', breakBefore: 'Nghỉ 10′' },
+          { number: 6, time: '11:10–12:00', session: 'Sáng' },
+          { number: 7, time: '12:30–13:20', session: 'Chiều' },
+          { number: 8, time: '13:20–14:10', session: 'Chiều' },
+          { number: 9, time: '14:20–15:10', session: 'Chiều', breakBefore: 'Nghỉ 10′' },
+          { number: 10, time: '15:10–16:00', session: 'Chiều' },
+          { number: 11, time: '16:10–17:00', session: 'Chiều', breakBefore: 'Nghỉ 10′' },
+          { number: 12, time: '17:00–17:50', session: 'Chiều' },
           { number: 13, time: '18:00–18:50', session: 'Tối' },
           { number: 14, time: '18:50–19:40', session: 'Tối' },
           { number: 15, time: '19:40–20:30', session: 'Tối' }
@@ -6172,7 +6175,7 @@
       { code: 'CSC14004', name: 'Khai thác dữ liệu và ứng dụng', credits: 4, type: 'BB', category: 'CHUYEN_NGANH', specialization: ['KHMT', 'KHDL'], semester: 5, elo: 'ELO4' },
       { code: 'CSC14005', name: 'Nhập môn học máy', credits: 4, type: 'BB', category: 'CHUYEN_NGANH', specialization: ['KHMT', 'KHDL', 'ATTT'], semester: 6, elo: 'ELO4' },
       { code: 'CSC14006', name: 'Nhận dạng', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['KHMT'], semester: 6, elo: 'ELO4' },
-      { code: 'CSC14101', name: 'Ẩn dữ liệu và chia sẻ thông tin', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['KHMT', 'ATTT'], semester: 6, elo: 'ELO4', isAltElective: true },
+      { code: 'CSC14101', name: 'Ẩn dữ liệu và chia sẻ thông tin', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['KHMT', 'CNTTriThuc', 'ATTT'], semester: 6, elo: 'ELO4', isAltElective: true },
       { code: 'CSC14111', name: 'Nhập môn thiết kế và phân tích giải thuật', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['KHMT'], semester: 6, elo: 'ELO2' },
       { code: 'CSC14118', name: 'Nhập môn dữ liệu lớn', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['KHMT', 'KHDL'], semester: 6, elo: 'ELO4' },
       { code: 'CSC14120', name: 'Lập trình song song', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['KHMT', 'CNTTriThuc', 'ATTT', 'KHDL'], semester: 7, elo: 'ELO3' },
@@ -6180,13 +6183,13 @@
       { code: 'CSC14105', name: 'Khoa học về web', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['KHMT'], semester: 6, elo: 'ELO4', isAltElective: true },
       { code: 'CSC14112', name: 'Sinh trắc học', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['KHMT'], semester: 7, elo: 'ELO4', isAltElective: true },
       { code: 'CSC14113', name: 'Trình biên dịch', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['KHMT'], semester: 7, elo: 'ELO3', isAltElective: true },
-      { code: 'CSC14117', name: 'Nhập môn lập trình kết nối vạn vật', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['KHMT'], semester: 7, elo: 'ELO3', isAltElective: true },
-      { code: 'CSC18002', name: 'Nhập môn TTNT tạo sinh', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['KHMT'], semester: 7, elo: 'ELO4', isAltElective: true },
-      { code: 'CSC18107', name: 'Các chủ đề chọn lọc trong TTNT', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['KHMT'], semester: 7, elo: 'ELO4', isAltElective: true },
+      { code: 'CSC14117', name: 'Nhập môn lập trình kết nối vạn vật', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['KHMT', 'ATTT', 'KHDL'], semester: 7, elo: 'ELO3', isAltElective: true },
+      { code: 'CSC18002', name: 'Nhập môn TTNT tạo sinh', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['KHMT', 'KHDL'], semester: 7, elo: 'ELO4', isAltElective: true },
+      { code: 'CSC18107', name: 'Các chủ đề chọn lọc trong TTNT', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['KHMT', 'KHDL'], semester: 7, elo: 'ELO4', isAltElective: true },
 
       // 3.2. Chuyên ngành Công nghệ tri thức (CNTTriThuc)
-      { code: 'CSC14007', name: 'Nhập môn phân tích độ phức tạp thuật toán', credits: 4, type: 'BB', category: 'CHUYEN_NGANH', specialization: ['CNTTriThuc'], semester: 5, elo: 'ELO2' },
-      { code: 'CSC15004', name: 'Học thống kê', credits: 4, type: 'BB', category: 'CHUYEN_NGANH', specialization: ['CNTTriThuc', 'KHDL'], semester: 5, elo: 'ELO4' },
+      { code: 'CSC14007', name: 'Nhập môn phân tích độ phức tạp thuật toán', credits: 4, type: 'BB', category: 'CHUYEN_NGANH', specialization: ['CNTTriThuc', 'ATTT'], semester: 5, elo: 'ELO2' },
+      { code: 'CSC15004', name: 'Học thống kê', credits: 4, type: 'BB', category: 'CHUYEN_NGANH', specialization: ['CNTTriThuc', 'ATTT', 'KHDL'], semester: 5, elo: 'ELO4' },
       { code: 'CSC15006', name: 'Nhập môn xử lý ngôn ngữ tự nhiên', credits: 4, type: 'BB', category: 'CHUYEN_NGANH', specialization: ['CNTTriThuc'], semester: 5, elo: 'ELO4' },
       { code: 'CSC15007', name: 'Thống kê máy tính và ứng dụng', credits: 4, type: 'BB', category: 'CHUYEN_NGANH', specialization: ['CNTTriThuc', 'KHDL'], semester: 6, elo: 'ELO4' },
       { code: 'CSC15009', name: 'Xử lý tín hiệu số', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['CNTTriThuc'], semester: 6, elo: 'ELO4' },
@@ -6196,18 +6199,18 @@
       { code: 'CSC15107', name: 'Phân tích dữ liệu bảo toàn tính riêng tư', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['CNTTriThuc', 'ATTT'], semester: 7, elo: 'ELO4' },
       { code: 'CSC15108', name: 'Pháp chứng cho dữ liệu số', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['CNTTriThuc', 'ATTT'], semester: 7, elo: 'ELO4', isAltElective: true },
       { code: 'CSC15110', name: 'Các công nghệ tiên tiến trong xử lý ngôn ngữ tự nhiên', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['CNTTriThuc'], semester: 7, elo: 'ELO4', isAltElective: true },
-      { code: 'CSC18106', name: 'Mô hình ngôn ngữ lớn', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['CNTTriThuc'], semester: 7, elo: 'ELO4', isAltElective: true },
+      { code: 'CSC18106', name: 'Mô hình ngôn ngữ lớn', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['KHMT', 'CNTTriThuc', 'KHDL'], semester: 7, elo: 'ELO4', isAltElective: true },
 
       // 3.3. Chuyên ngành Thị giác máy tính (TGMT)
       { code: 'CSC16001', name: 'Đồ họa máy tính', credits: 4, type: 'BB', category: 'CHUYEN_NGANH', specialization: ['TGMT'], semester: 5, elo: 'ELO4' },
       { code: 'CSC16002', name: 'Phương pháp toán trong phân tích DL thị giác', credits: 4, type: 'BB', category: 'CHUYEN_NGANH', specialization: ['TGMT'], semester: 5, elo: 'ELO1' },
       { code: 'CSC16003', name: 'Phân tích thống kê dữ liệu nhiều biến', credits: 4, type: 'BB', category: 'CHUYEN_NGANH', specialization: ['TGMT'], semester: 5, elo: 'ELO1' },
       { code: 'CSC16004', name: 'Thị giác máy tính', credits: 4, type: 'BB', category: 'CHUYEN_NGANH', specialization: ['TGMT'], semester: 6, elo: 'ELO4' },
-      { code: 'CSC16005', name: 'Xử lý ảnh số và video số', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['TGMT'], semester: 5, elo: 'ELO4' },
+      { code: 'CSC16005', name: 'Xử lý ảnh số và video số', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['KHMT', 'TGMT'], semester: 5, elo: 'ELO4' },
       { code: 'CSC16101', name: 'Đồ họa ứng dụng', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['TGMT'], semester: 6, elo: 'ELO4' },
       { code: 'CSC16102', name: 'Kỹ thuật lập trình xử lý ảnh số và video số', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['TGMT'], semester: 7, elo: 'ELO2', isAltElective: true },
       { code: 'CSC16105', name: 'Truy vấn thông tin thị giác', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['TGMT'], semester: 7, elo: 'ELO4' },
-      { code: 'CSC16106', name: 'Nhập môn lập trình điều khiển thiết bị thông minh', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['TGMT', 'CNTTriThuc'], semester: 7, elo: 'ELO3', isAltElective: true },
+      { code: 'CSC16106', name: 'Nhập môn lập trình điều khiển thiết bị thông minh', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['TGMT', 'CNTTriThuc', 'ATTT'], semester: 7, elo: 'ELO3', isAltElective: true },
       { code: 'CSC16107', name: 'Ứng dụng thị giác máy tính', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['TGMT'], semester: 7, elo: 'ELO5' },
       { code: 'CSC16109', name: 'Ứng dụng xử lý ảnh số và video số', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['TGMT'], semester: 7, elo: 'ELO4', isAltElective: true },
       { code: 'CSC16113', name: 'Thị giác máy tính ba chiều', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['TGMT'], semester: 7, elo: 'ELO4', isAltElective: true },
@@ -6221,14 +6224,16 @@
       { code: 'CSC15005', name: 'Nhập môn mã hóa – mật mã', credits: 4, type: 'BB', category: 'CHUYEN_NGANH', specialization: ['ATTT', 'CNTTriThuc'], semester: 6, elo: 'ELO1' },
       { code: 'CSC15010', name: 'Blockchain và ứng dụng', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['ATTT', 'CNTTriThuc'], semester: 6, elo: 'ELO4' },
       { code: 'CSC15109', name: 'Nhập môn tính toán lượng tử', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['ATTT', 'CNTTriThuc'], semester: 7, elo: 'ELO4' },
+      { code: 'CSC11004', name: 'Mạng máy tính nâng cao', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['ATTT'], semester: 6, elo: 'ELO3', isAltElective: true },
+      { code: 'CSC12001', name: 'An toàn và bảo mật dữ liệu trong hệ thống thông tin', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['ATTT'], semester: 6, elo: 'ELO3', isAltElective: true },
       { code: 'CSC11120', name: 'Bảo mật web và thiết bị di động', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['ATTT'], semester: 6, elo: 'ELO3' },
-      { code: 'CSC11115', name: 'An ninh mạng', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['ATTT'], semester: 6, elo: 'ELO3', isAltElective: true },
-      { code: 'CSC18101', name: 'Trí tuệ nhân tạo cho an ninh thông tin', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['ATTT'], semester: 7, elo: 'ELO4', isAltElective: true },
+      { code: 'CSC11115', name: 'An ninh mạng', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['ALL'], semester: 6, elo: 'ELO3', isAltElective: true },
+      { code: 'CSC18101', name: 'Trí tuệ nhân tạo cho an ninh thông tin', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['ALL'], semester: 7, elo: 'ELO4', isAltElective: true },
 
       // 3.5. Chuyên ngành Khoa học dữ liệu (KHDL)
-      { code: 'CSC10108', name: 'Trực quan hóa dữ liệu', credits: 4, type: 'BB', category: 'CHUYEN_NGANH', specialization: ['KHDL'], semester: 5, elo: 'ELO5' },
-      { code: 'CSC14119', name: 'Nhập môn khoa học dữ liệu', credits: 4, type: 'BB', category: 'CHUYEN_NGANH', specialization: ['KHDL'], semester: 5, elo: 'ELO4' },
-      { code: 'CSC17001', name: 'Phân tích dữ liệu thông minh', credits: 4, type: 'BB', category: 'CHUYEN_NGANH', specialization: ['KHDL'], semester: 6, elo: 'ELO4' },
+      { code: 'CSC10108', name: 'Trực quan hóa dữ liệu', credits: 4, type: 'BB', category: 'CHUYEN_NGANH', specialization: ['KHMT', 'KHDL'], semester: 5, elo: 'ELO5' },
+      { code: 'CSC14119', name: 'Nhập môn khoa học dữ liệu', credits: 4, type: 'BB', category: 'CHUYEN_NGANH', specialization: ['KHMT', 'KHDL'], semester: 5, elo: 'ELO4' },
+      { code: 'CSC17001', name: 'Phân tích dữ liệu thông minh', credits: 4, type: 'BB', category: 'CHUYEN_NGANH', specialization: ['KHMT', 'KHDL'], semester: 6, elo: 'ELO4' },
       { code: 'CSC17104', name: 'Lập trình cho khoa học dữ liệu', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['KHDL'], semester: 6, elo: 'ELO2' },
       { code: 'CSC17103', name: 'Khai thác dữ liệu đồ thị', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['KHDL'], semester: 7, elo: 'ELO4', isAltElective: true },
       { code: 'CSC17106', name: 'Xử lý phân tích dữ liệu trực tuyến', credits: 4, type: 'TC', category: 'CHUYEN_NGANH', specialization: ['KHDL'], semester: 7, elo: 'ELO4', isAltElective: true },
@@ -6250,13 +6255,13 @@
       { code: 'CSC10252', name: 'Thực tập tốt nghiệp', credits: 10, type: 'TC', category: 'TOT_NGHIEP', specialization: ['ALL'], semester: 8, gradOpt: 2, elo: 'ELO5' },
       // Phương án 3: Thực tập dự án / Đồ án tốt nghiệp (6 TC) + 01 Học phần Chuyên đề tốt nghiệp (4 TC)
       { code: 'CSC10204', name: 'Thực tập dự án tốt nghiệp', credits: 6, type: 'TC', category: 'TOT_NGHIEP', specialization: ['ALL'], semester: 8, gradOpt: 3, elo: 'ELO5' },
-      { code: 'CSC15201', name: 'Đồ án tốt nghiệp (CNTTriThuc)', credits: 6, type: 'TC', category: 'TOT_NGHIEP', specialization: ['CNTTriThuc'], semester: 8, gradOpt: 3, elo: 'ELO5', isAltElective: true },
-      { code: 'CSC15202', name: 'Đồ án tốt nghiệp (CNTTriThuc / ATTT)', credits: 6, type: 'TC', category: 'TOT_NGHIEP', specialization: ['CNTTriThuc', 'ATTT'], semester: 8, gradOpt: 3, elo: 'ELO5', isAltElective: true },
+      { code: 'CSC15201', name: 'Đồ án Mã hóa ứng dụng và an ninh thông tin', credits: 6, type: 'TC', category: 'TOT_NGHIEP', specialization: ['CNTTriThuc', 'ATTT'], semester: 8, gradOpt: 3, elo: 'ELO5', isAltElective: true },
+      { code: 'CSC15202', name: 'Đồ án ứng dụng xử lý ngôn ngữ tự nhiên', credits: 6, type: 'TC', category: 'TOT_NGHIEP', specialization: ['CNTTriThuc'], semester: 8, gradOpt: 3, elo: 'ELO5', isAltElective: true },
       { code: 'CSC14114', name: 'Ứng dụng dữ liệu lớn (CĐ TN)', credits: 4, type: 'TC', category: 'TOT_NGHIEP', specialization: ['KHMT'], semester: 8, gradOpt: 3, elo: 'ELO4', isAltElective: true },
       { code: 'CSC14115', name: 'Khoa học dữ liệu ứng dụng (CĐ TN)', credits: 4, type: 'TC', category: 'TOT_NGHIEP', specialization: ['KHMT', 'KHDL'], semester: 8, gradOpt: 3, elo: 'ELO4' },
       { code: 'CSC14116', name: 'Lập trình song song ứng dụng (CĐ TN)', credits: 4, type: 'TC', category: 'TOT_NGHIEP', specialization: ['KHMT', 'KHDL'], semester: 8, gradOpt: 3, elo: 'ELO3', isAltElective: true },
       { code: 'CSC15104', name: 'An toàn và phục hồi dữ liệu (CĐ TN)', credits: 4, type: 'TC', category: 'TOT_NGHIEP', specialization: ['CNTTriThuc', 'ATTT'], semester: 8, gradOpt: 3, elo: 'ELO3', isAltElective: true },
-      { code: 'CSC15105', name: 'Khai thác dữ liệu văn bản và ứng dụng (CĐ TN)', credits: 4, type: 'TC', category: 'TOT_NGHIEP', specialization: ['CNTTriThuc', 'ATTT'], semester: 8, gradOpt: 3, elo: 'ELO4' },
+      { code: 'CSC15105', name: 'Khai thác dữ liệu văn bản và ứng dụng (CĐ TN)', credits: 4, type: 'TC', category: 'TOT_NGHIEP', specialization: ['CNTTriThuc'], semester: 8, gradOpt: 3, elo: 'ELO4' },
       { code: 'CSC15106', name: 'Seminar Công nghệ tri thức (CĐ TN)', credits: 4, type: 'TC', category: 'TOT_NGHIEP', specialization: ['CNTTriThuc'], semester: 8, gradOpt: 3, elo: 'ELO5', isAltElective: true },
       { code: 'CSC16110', name: 'Chuyên đề Đồ họa máy tính (CĐ TN)', credits: 4, type: 'TC', category: 'TOT_NGHIEP', specialization: ['TGMT'], semester: 8, gradOpt: 3, elo: 'ELO4', isAltElective: true },
       { code: 'CSC16111', name: 'Chuyên đề Thị giác máy tính (CĐ TN)', credits: 4, type: 'TC', category: 'TOT_NGHIEP', specialization: ['TGMT'], semester: 8, gradOpt: 3, elo: 'ELO4' },
@@ -6366,6 +6371,7 @@
       let plannedTotal = 0;
       let latestGradTerm = 0;
       let hasSummerPlanned = false;
+      const sem7SpecCourses = [];
 
       courses.forEach(course => {
         if (course.category === 'DIEU_KIEN') return;
@@ -6380,12 +6386,17 @@
         plannedTotal += Number(course.credits) || 0;
         if (isSummerSemester(sem)) hasSummerPlanned = true;
         if (course.category === 'TOT_NGHIEP' && sem > latestGradTerm) latestGradTerm = sem;
+        if (course.category === 'CHUYEN_NGANH' && sem >= 7) {
+          sem7SpecCourses.push({ code: course.code, name: course.name, semester: sem });
+        }
       });
 
       let cumulative = 0;
       let finishTerm = null;
+      const cumulativeBySem = {};
       ALL_ORDERED_SEMESTERS.forEach(sem => {
         cumulative += termCredits[sem];
+        cumulativeBySem[sem] = cumulative;
         if (finishTerm === null && cumulative >= 138 && sem >= latestGradTerm) {
           finishTerm = sem;
         }
@@ -6398,6 +6409,15 @@
       const underloadMain = MAIN_SEMESTERS.filter(s =>
         s < lastActiveMain && (finishTerm === null || s < finishTerm) && termCredits[s] < MIN_SEMESTER_CREDITS
       );
+      // Điều 16.1a QĐ 1175: cảnh báo học tập nếu đạt < 7 TC trong kỳ chính (trừ khi đã tích lũy >= 130 TC)
+      const academicWarningTerms = MAIN_SEMESTERS.filter(s =>
+        s < lastActiveMain &&
+        (finishTerm === null || s < finishTerm) &&
+        termCredits[s] > 0 &&
+        termCredits[s] < 7 &&
+        (cumulativeBySem[s] || 0) < 130
+      );
+      const needsEnglishForSem7 = !Boolean(appState.subConditions && appState.subConditions.english) && sem7SpecCourses.length > 0;
 
       let timelineBadge = 'Chưa đủ 138 TC';
       let timelineDetail = `Kế hoạch hiện xếp ${plannedTotal}/138 TC (còn thiếu ${Math.max(0, 138 - plannedTotal)} TC).`;
@@ -6418,19 +6438,23 @@
           timelineTone = 'ok';
         }
       }
-      if (overloadMain.length || overloadSummer.length) {
+      if (overloadMain.length || overloadSummer.length || academicWarningTerms.length) {
         timelineTone = 'danger';
       }
 
       return {
         standing,
         termCredits,
+        cumulativeBySem,
         plannedTotal,
         finishTerm,
         hasSummerPlanned,
         overloadMain,
         overloadSummer,
         underloadMain,
+        academicWarningTerms,
+        needsEnglishForSem7,
+        sem7SpecCourses,
         lastActiveMain,
         timelineBadge,
         timelineDetail,
@@ -6558,25 +6582,23 @@
       CSC18107: ["CSC14003"],
       CSC15202: ["CSC10012"],
       MTH00022: ["MTH00021"],
-      PHY00002: ["PHY00001"],
-      CHE00002: ["CHE00001"],
-      CHE00082: ["CHE00081"],
-      BIO00002: ["BIO00001"],
-      BIO00082: ["BIO00081"],
       BAA00022: ["BAA00021"],
       ADD00032: ["ADD00031"],
       ADD00033: ["ADD00032"],
-      ADD00034: ["ADD00033"],
-      CSC13120: ["CSC13119"],
-      CSC13122: ["CSC13121"]
+      ADD00034: ["ADD00033"]
     };
 
-    // Học phần khuyến khích học trước (không khóa cứng, chỉ hiển thị gợi ý theo ghi chú PDF)
+    // Học phần khuyến khích học trước (không khóa cứng, cho phép xếp chung kỳ theo thực tế K2025)
     const RECOMMENDED_PREREQS_MAP = {
       CSC12107: ["CSC12002"],
       CSC12108: ["CSC12005"],
       CSC12111: ["CSC12002"],
-      CSC17106: ["CSC12002"]
+      CSC17106: ["CSC12002"],
+      PHY00002: ["PHY00001"],
+      CHE00002: ["CHE00001"],
+      CHE00082: ["CHE00081"],
+      BIO00002: ["BIO00001"],
+      BIO00082: ["BIO00081"]
     };
 
     // Học phần học trước hoặc có thể học song song (theo ghi chú PDF)
@@ -6611,7 +6633,7 @@
         return { ok: true, kind: 'ok', text: rec.score10 !== null ? `✓ Đạt (${rec.score10})` : '✓ Đạt' };
       }
       if (isFailedCourse(course)) {
-        return { ok: false, kind: 'fail', text: `✕ Rớt (${rec.score10})`, shortReason: `rớt ${rec.score10} < 4.0` };
+        return { ok: false, kind: 'fail', text: `✕ Rớt (${rec.score10})`, shortReason: `rớt ${rec.score10} < 5.0` };
       }
       if (rec.status === 'DANG_HOC') {
         return { ok: false, kind: 'wait', text: '◐ Đang học', shortReason: 'đang học' };
@@ -6643,7 +6665,7 @@
         const state = ok
           ? { ok: true, kind: 'ok', text: isPassedCourse(preCourse) ? `✓ Đạt (${rec.score10})` : '✓ Song song' }
           : (isFailedCourse(preCourse)
-              ? { ok: false, kind: 'fail', text: `✕ Rớt (${rec.score10})`, shortReason: `rớt ${rec.score10} < 4.0` }
+              ? { ok: false, kind: 'fail', text: `✕ Rớt (${rec.score10})`, shortReason: `rớt ${rec.score10} < 5.0` }
               : { ok: false, kind: 'wait', text: '○ Chưa học', shortReason: 'chưa học hoặc chưa song song' });
         items.push({
           code: preCode,
@@ -6678,7 +6700,7 @@
 
     function formatMissingPrereqToast(course, missing) {
       const details = missing.map(m => `${m.name} (${m.shortReason})`).join(', ');
-      return `🔒 Không thể chọn/nhập điểm ${course.name}: cần đạt (≥ 4.0) học phần tiên quyết ${details}.`;
+      return `🔒 Không thể chọn/nhập điểm ${course.name}: cần đạt (≥ 5.0) học phần tiên quyết ${details}.`;
     }
 
     function enforcePrerequisitesCascade(silent = false) {
@@ -6719,48 +6741,13 @@
     }
 
     const COURSE_CONFLICT_GROUPS = [
-      // 1. Nhóm học phần chuỗi nối tiếp: KHÔNG được chọn học cùng 1 học kỳ
+      // 1. Nhóm học phần chuỗi nối tiếp bắt buộc: KHÔNG được chọn học cùng 1 học kỳ
       {
         id: 'seq-vi-tich-phan',
         name: 'Nhóm Vi tích phân',
         kind: 'SEQUENTIAL',
         codes: ['MTH00021', 'MTH00022'],
         ruleText: 'Không được chọn học cùng 1 học kỳ; Vi tích phân 1 cần học trước Vi tích phân 2.'
-      },
-      {
-        id: 'seq-vat-ly',
-        name: 'Nhóm Vật lý đại cương',
-        kind: 'SEQUENTIAL',
-        codes: ['PHY00001', 'PHY00002'],
-        ruleText: 'Không được chọn học cùng 1 học kỳ; Vật lý đại cương 1 cần học trước Vật lý đại cương 2.'
-      },
-      {
-        id: 'seq-hoa-dc',
-        name: 'Nhóm Hóa đại cương',
-        kind: 'SEQUENTIAL',
-        codes: ['CHE00001', 'CHE00002'],
-        ruleText: 'Không được chọn học cùng 1 học kỳ; Hóa đại cương 1 cần học trước Hóa đại cương 2.'
-      },
-      {
-        id: 'seq-th-hoa-dc',
-        name: 'Nhóm Thực hành Hóa đại cương',
-        kind: 'SEQUENTIAL',
-        codes: ['CHE00081', 'CHE00082'],
-        ruleText: 'Không được chọn học cùng 1 học kỳ; Thực hành Hóa đại cương 1 cần học trước phần 2.'
-      },
-      {
-        id: 'seq-sinh-dc',
-        name: 'Nhóm Sinh đại cương',
-        kind: 'SEQUENTIAL',
-        codes: ['BIO00001', 'BIO00002'],
-        ruleText: 'Không được chọn học cùng 1 học kỳ; Sinh đại cương 1 cần học trước Sinh đại cương 2.'
-      },
-      {
-        id: 'seq-tt-sinh-dc',
-        name: 'Nhóm Thực tập Sinh đại cương',
-        kind: 'SEQUENTIAL',
-        codes: ['BIO00081', 'BIO00082'],
-        ruleText: 'Không được chọn học cùng 1 học kỳ; Thực tập Sinh đại cương 1 cần học trước phần 2.'
       },
       {
         id: 'seq-the-duc',
@@ -7108,6 +7095,35 @@
         }
       });
 
+      // 6. Cảnh báo chuẩn Ngoại ngữ trước HK7 (QĐ 1625 / Sổ tay SV trang 53–54)
+      if (!Boolean(appState.subConditions && appState.subConditions.english)) {
+        const sem7SpecByTerm = new Map();
+        activeCourses.forEach(course => {
+          if (course.category !== 'CHUYEN_NGANH') return;
+          const st = getEffectiveState(course);
+          if (!st.isPlanned || st.semester < 7) return;
+          if (!sem7SpecByTerm.has(st.semester)) sem7SpecByTerm.set(st.semester, []);
+          sem7SpecByTerm.get(st.semester).push(course);
+        });
+        sem7SpecByTerm.forEach((list, sem) => {
+          const codes = list.map(c => c.code);
+          const semLabel = formatSemesterLabel(sem);
+          registerWarning({
+            id: `english-sem7-${sem}`,
+            severity: 'warn',
+            scope: 'ENGLISH_SEM7',
+            groupId: 'english-sem7',
+            groupName: 'Chuẩn Ngoại ngữ trước HK7 (Sổ tay SV)',
+            kind: 'ENGLISH_GATE',
+            semester: sem,
+            codes,
+            title: `Cần đạt Ngoại ngữ trước ${semLabel}`,
+            message: `${semLabel} có ${list.length} học phần Chuyên ngành. Theo Sổ tay SV (QĐ 1625), sinh viên đại trà phải nộp chứng chỉ chuẩn đầu ra (hoặc xong 4 môn Anh văn / đạt ≥ 5.0 nội bộ) trước HK7 ít nhất 2 tuần mới được đăng ký học phần chuyên ngành.`,
+            fixAction: null
+          });
+        });
+      }
+
       return { warnings, bySemester, byCourse, studyingWarnings, timetableWarnings };
     }
 
@@ -7394,7 +7410,7 @@
     }
 
     /* ==========================================================================
-       3. GRADE CONVERSION & BUSINESS LOGIC (FIT-HCMUS K2025 STANDARD)
+       3. GRADE CONVERSION & BUSINESS LOGIC (QĐ 1175/QĐ-KHTN & K2025 STANDARD)
        ========================================================================== */
     function convertScore10To4(score10) {
       if (score10 === null || String(score10).trim() === '') {
@@ -7404,10 +7420,14 @@
       if (!Number.isFinite(val) || val < 0 || val > 10) {
         return { score4: null, letter: '-', passed: false };
       }
-      if (val >= 8.5) return { score4: 4.0, letter: 'A', passed: true };
-      if (val >= 7.0) return { score4: 3.0, letter: 'B', passed: true };
-      if (val >= 5.5) return { score4: 2.0, letter: 'C', passed: true };
-      if (val >= 4.0) return { score4: 1.0, letter: 'D', passed: true };
+      // Quy đổi 8 mức theo Điều 11.1 & ngưỡng đạt >= 5.0 theo Điều 11.4 QĐ 1175/QĐ-KHTN
+      if (val >= 9.0) return { score4: 4.0, letter: 'A+', passed: true };
+      if (val >= 8.0) return { score4: 3.5, letter: 'A',  passed: true };
+      if (val >= 7.0) return { score4: 3.0, letter: 'B+', passed: true };
+      if (val >= 6.0) return { score4: 2.5, letter: 'B',  passed: true };
+      if (val >= 5.0) return { score4: 2.0, letter: 'C',  passed: true };
+      if (val >= 4.0) return { score4: 1.5, letter: 'D+', passed: false };
+      if (val >= 3.0) return { score4: 1.0, letter: 'D',  passed: false };
       return { score4: 0.0, letter: 'F', passed: false };
     }
 
@@ -7761,7 +7781,7 @@
       const score10 = Number(rec.score10);
       return Number.isFinite(score10) &&
         score10 >= 0 &&
-        score10 < 4;
+        score10 < 5;
     }
 
     const SUB_CONDITION_COURSES = {
@@ -7812,9 +7832,12 @@
       let inProgressCredits = 0;
       let failedCredits = 0;
       let registeredCredits = 0;
-      let gradedCredits = 0;
+      let gradedCredits = 0;      // Số TC đã đạt có điểm (tính ĐTBTL - Điều 15.1b QĐ 1175)
       let weightedSum4 = 0;
       let weightedSum10 = 0;
+      let avgGradedCredits = 0;   // Số TC đã học có điểm, gồm cả môn rớt (tính ĐTB - Điều 15.1a QĐ 1175)
+      let avgWeightedSum4 = 0;
+      let avgWeightedSum10 = 0;
       let mandatoryDebtCount = 0;
 
       const catEarned = {
@@ -7850,11 +7873,18 @@
           catEarned[course.category] = (catEarned[course.category] || 0) + course.credits;
         }
 
-        // GPA includes completed/graded professional courses (status DA_XONG), excluding condition courses.
+        // Điều 15.1 QĐ 1175: loại trừ GDTC, GDQP-AN, Ngoại ngữ khỏi ĐTB và ĐTBTL.
         if (!isSubCondition && hasValidScore && rec.status === 'DA_XONG') {
-          gradedCredits += course.credits;
-          weightedSum4 += course.credits * conv.score4;
-          weightedSum10 += course.credits * Math.max(0, Math.min(10, score10));
+          const clamped10 = Math.max(0, Math.min(10, score10));
+          avgGradedCredits += course.credits;
+          avgWeightedSum4 += course.credits * conv.score4;
+          avgWeightedSum10 += course.credits * clamped10;
+
+          if (conv.passed) {
+            gradedCredits += course.credits;
+            weightedSum4 += course.credits * conv.score4;
+            weightedSum10 += course.credits * clamped10;
+          }
         }
       });
 
@@ -7867,15 +7897,20 @@
 
       const gpa4 = gradedCredits > 0 ? (weightedSum4 / gradedCredits) : 0;
       const gpa10 = gradedCredits > 0 ? (weightedSum10 / gradedCredits) : 0;
+      const avg4 = avgGradedCredits > 0 ? (avgWeightedSum4 / avgGradedCredits) : 0;
+      const avg10 = avgGradedCredits > 0 ? (avgWeightedSum10 / avgGradedCredits) : 0;
       const allMandatoryPassed = mandatoryDebtCount === 0;
 
+      // Xếp loại học lực theo thang 10 (Điều 15.2b QĐ 1175 - khóa tuyển 2021 trở về sau)
       let rank = 'Chưa xếp loại';
-      if (gradedCredits > 0) {
-        if (gpa4 >= 3.6) rank = 'Xuất sắc';
-        else if (gpa4 >= 3.2) rank = 'Giỏi';
-        else if (gpa4 >= 2.5) rank = 'Khá';
-        else if (gpa4 >= 2.0) rank = 'Trung bình';
-        else rank = 'Yếu';
+      if (avgGradedCredits > 0) {
+        const rankScore10 = gradedCredits > 0 ? gpa10 : avg10;
+        if (rankScore10 >= 9.0) rank = 'Xuất sắc';
+        else if (rankScore10 >= 8.0) rank = 'Giỏi';
+        else if (rankScore10 >= 7.0) rank = 'Khá';
+        else if (rankScore10 >= 5.0) rank = 'Trung bình';
+        else if (rankScore10 >= 4.0) rank = 'Yếu';
+        else rank = 'Kém';
       }
 
       const allSubPassed = !!(appState.subConditions.gdtc && appState.subConditions.gdqp && appState.subConditions.english);
@@ -7885,7 +7920,7 @@
         catEarned.CO_SO_NGANH >= 38 &&
         catEarned.CHUYEN_NGANH >= 34 &&
         catEarned.TOT_NGHIEP >= 10 &&
-        gpa4 >= 2.0 &&
+        gpa10 >= 5.0 &&
         allSubPassed &&
         allMandatoryPassed;
 
@@ -7896,10 +7931,13 @@
         registeredCredits,
         progressCredits: earnedCredits,
         gradedCredits,
+        avgGradedCredits,
         mandatoryDebtCount,
         allMandatoryPassed,
         gpa4,
         gpa10,
+        avg4,
+        avg10,
         rank,
         catEarned,
         allSubPassed,
@@ -7989,7 +8027,7 @@
       renderAvatarContent(document.getElementById('profileAvatarInner'));
       renderCoverBanner();
 
-      // Ring 1: Credits (chỉ tính tín chỉ chuyên môn tích lũy đạt >= 4.0)
+      // Ring 1: Credits (chỉ tính tín chỉ chuyên môn tích lũy đạt >= 5.0)
       const pctCredits = Math.min(100, Math.round((m.earnedCredits / 138) * 100));
       const offsetCredits = circumference - (Math.min(1, m.earnedCredits / 138) * circumference);
       document.getElementById('ringCreditsBar').style.strokeDashoffset = offsetCredits.toFixed(1);
@@ -8042,7 +8080,7 @@
         eligBadge.textContent = '🎓 ĐỦ ĐIỀU KIỆN TỐT NGHIỆP';
         eligBadge.style.background = 'rgba(16, 185, 129, 0.85)';
       } else {
-        eligBadge.textContent = `● ${m.earnedCredits}/138 TC • GPA ${m.gpa4.toFixed(2)}`;
+        eligBadge.textContent = `● ${m.earnedCredits}/138 TC • ĐTBTL ${m.gpa10.toFixed(2)} (GPA ${m.gpa4.toFixed(2)})`;
         eligBadge.style.background = 'rgba(15, 23, 42, 0.52)';
       }
 
@@ -8059,7 +8097,7 @@
 
       // Render Sub-tab 1B: 3 Graduation Conditions Check Cards
       const dk1Pass = m.earnedCredits >= 138 && m.catEarned.DAI_CUONG >= 56 && m.catEarned.CO_SO_NGANH >= 38 && m.catEarned.CHUYEN_NGANH >= 34 && m.catEarned.TOT_NGHIEP >= 10;
-      const dk2Pass = m.gradedCredits > 0 && m.gpa4 >= 2.0 && m.allMandatoryPassed;
+      const dk2Pass = m.gradedCredits > 0 && m.gpa10 >= 5.0 && m.allMandatoryPassed;
       const dk3Pass = m.allSubPassed;
 
       const gradGrid = document.getElementById('gradConditionsGrid');
@@ -8084,9 +8122,11 @@
               <span class="cat-shape-badge mono">ĐK-02 • HỌC LỰC</span>
               <span class="countdown-badge">${dk2Pass ? '✓ ĐẠT' : 'CHƯA ĐẠT'}</span>
             </div>
-            <div style="font-size:0.86rem;font-weight:800;">GPA ≥ 2.00 • Đạt học phần BB</div>
+            <div style="font-size:0.86rem;font-weight:800;">ĐTBTL ≥ 5.00 (Hệ 10) • Đạt học phần BB</div>
             <div class="grad-meta-row">
-              <span class="grad-meta-chip">GPA <b class="mono">${m.gpa4.toFixed(2)}</b>/4.00</span>
+              <span class="grad-meta-chip" title="Điểm trung bình tích lũy thang 10 (Điều 15.1b QĐ 1175)">ĐTBTL <b class="mono">${m.gpa10.toFixed(2)}</b>/10</span>
+              <span class="grad-meta-chip" title="Quy đổi hệ 4 tham khảo (Điều 11.1 QĐ 1175)">Hệ 4: <b class="mono">${m.gpa4.toFixed(2)}</b></span>
+              ${m.avgGradedCredits > m.gradedCredits ? `<span class="grad-meta-chip" title="Điểm trung bình gồm cả học phần không đạt (Điều 15.1a)">ĐTB chung: <b class="mono">${m.avg10.toFixed(2)}</b></span>` : ''}
               <span class="grad-meta-chip">Nợ BB: <b class="mono">${m.mandatoryDebtCount}</b></span>
             </div>
           </div>
@@ -8140,6 +8180,13 @@
         const limitIssues = [];
         if (f.overloadMain.length) limitIssues.push(`Vượt 25 TC: ${f.overloadMain.map(formatSemesterLabel).join(', ')}`);
         if (f.overloadSummer.length) limitIssues.push(`Vượt 12 TC hè: ${f.overloadSummer.map(formatSemesterLabel).join(', ')}`);
+        if (f.academicWarningTerms && f.academicWarningTerms.length) {
+          limitIssues.push(`Cảnh báo < 7 TC (Đ.16.1): ${f.academicWarningTerms.map(formatSemesterLabel).join(', ')}`);
+        }
+        const softIssues = [];
+        if (f.needsEnglishForSem7) {
+          softIssues.push('Cần đạt chuẩn Ngoại ngữ trước HK7 (QĐ 1625) để ĐKHP chuyên ngành');
+        }
 
         qdWrap.innerHTML = `
           <div class="qd1175-card">
@@ -8178,6 +8225,9 @@
               ${limitIssues.length
                 ? `<span class="grad-meta-chip" style="border-color:var(--danger);color:var(--danger);">⚠️ ${escapeHtml(limitIssues.join(' • '))}</span>`
                 : `<span class="grad-meta-chip" style="border-color:var(--status-done);color:var(--status-done);">✓ Đúng định mức QĐ 1175</span>`}
+              ${softIssues.length
+                ? `<span class="grad-meta-chip" style="border-color:var(--accent-gold);color:var(--accent-gold);">🌐 ${escapeHtml(softIssues.join(' • '))}</span>`
+                : ''}
             </div>
           </div>
         `;
@@ -8220,7 +8270,7 @@
       }
 
       const groupAnalysis = analyzeCourseGroupConflicts();
-      const tab2Warnings = groupAnalysis.warnings.filter(w => w.scope !== 'PREREQ_SEMESTER');
+      const tab2Warnings = groupAnalysis.warnings.filter(w => w.scope !== 'PREREQ_SEMESTER' && w.scope !== 'ENGLISH_SEM7');
       renderGroupWarningBanner(
         document.getElementById('courseGroupWarnings'),
         tab2Warnings,
@@ -8277,7 +8327,7 @@
       container.innerHTML = filtered.map(course => {
         const rec = getCourseRecord(course);
         const catMeta = CATEGORY_META[course.category] || CATEGORY_META.DAI_CUONG;
-        const courseWarnings = (groupAnalysis.byCourse[course.code] || []).filter(w => w.scope !== 'PREREQ_SEMESTER');
+        const courseWarnings = (groupAnalysis.byCourse[course.code] || []).filter(w => w.scope !== 'PREREQ_SEMESTER' && w.scope !== 'ENGLISH_SEM7');
         const hasGroupConflict = courseWarnings.length > 0;
         const primaryConflict = hasGroupConflict ? courseWarnings[0] : null;
         const prereqStatus = getPrerequisiteStatus(course.code);
@@ -8290,15 +8340,16 @@
 
         const isPassed = isPassedCourse(course);
         const effType = getEffectiveCourseType(course);
+        const letterSlug = conv.letter !== '-' ? conv.letter.replace('+', 'plus') : '';
         const gradeClass = isDK
           ? (isFailed ? 'grade-F' : (isPassed ? 'grade-DK' : ''))
-          : (conv.letter !== '-' ? `grade-${conv.letter}` : '');
+          : (letterSlug ? `grade-${letterSlug}` : '');
 
         const badgeText = isLocked
           ? '🔒'
           : (isDK
               ? (isFailed ? 'CHƯA ĐẠT' : (isPassed ? 'ĐẠT' : 'ĐK'))
-              : (conv.letter !== '-' ? `${conv.letter}•${conv.score4.toFixed(0)}` : '—'));
+              : (conv.letter !== '-' ? `${conv.letter}•${conv.score4.toFixed(1)}` : '—'));
 
         return `
           <article class="course-tile status-${isFailed ? 'FAILED' : rec.status}${isLocked ? ' prereq-locked' : ''}${hasGroupConflict ? ' group-conflict' : ''}"
@@ -8317,7 +8368,7 @@
               <button class="status-orb-btn ${isLocked ? 'LOCKED' : (isFailed ? 'FAILED' : rec.status)}"
                       data-action="cycle-status"
                       data-code="${escapeHtml(course.code)}"
-                      title="${isLocked ? escapeHtml(`Đang khóa • Cần đạt (≥ 4.0): ${missingNamesText}`) : `${isFailed ? 'Rớt môn: điểm dưới 4.0 · ' : ''}Đổi trạng thái: Chưa học (○) → Đang học (◐) → Đã xong (●)`}">
+                      title="${isLocked ? escapeHtml(`Đang khóa • Cần đạt (≥ 5.0): ${missingNamesText}`) : `${isFailed ? 'Rớt môn: điểm dưới 5.0 · ' : ''}Đổi trạng thái: Chưa học (○) → Đang học (◐) → Đã xong (●)`}">
                 ${isLocked ? '🔒' : (isFailed ? '✕' : getStatusSymbol(rec.status))}
               </button>
             </div>
@@ -8325,7 +8376,7 @@
             <!-- Row 2: PROMINENT VIETNAMESE COURSE NAME (Click to open details) -->
             <div class="tile-name-row" data-action="open-detail" data-code="${escapeHtml(course.code)}">
               <span class="course-name-text">${escapeHtml(course.name)}</span>
-              ${isLocked ? `<span class="course-prereq-pill" title="${escapeWarningHtml(`Cần hoàn thành (≥ 4.0): ${missingNamesText}`)}">🔒 Tiên quyết: ${escapeWarningHtml(missingNamesText)}</span>` : ''}
+              ${isLocked ? `<span class="course-prereq-pill" title="${escapeWarningHtml(`Cần hoàn thành (≥ 5.0): ${missingNamesText}`)}">🔒 Tiên quyết: ${escapeWarningHtml(missingNamesText)}</span>` : ''}
               ${primaryConflict ? `<span class="course-conflict-pill" title="${escapeWarningHtml(primaryConflict.message)}">⚠️ ${primaryConflict.scope === 'STUDYING' ? 'Đang học cùng nhóm' : (primaryConflict.semester ? `Trùng nhóm ${formatSemesterLabel(primaryConflict.semester)}` : 'Trùng nhóm học phần')}</span>` : ''}
             </div>
 
@@ -8385,7 +8436,7 @@
           if (ps.recommended.length > 0) {
             extraHtml += `<div style="margin-top:6px;font-size:0.7rem;color:var(--text-muted);font-weight:700;">💡 Khuyến khích học trước: ${escapeWarningHtml(ps.recommended.map(r => r.name).join(', '))}</div>`;
           }
-          const ws = (analyzeCourseGroupConflicts().byCourse[course.code] || []).filter(w => w.scope !== 'PREREQ_SEMESTER');
+          const ws = (analyzeCourseGroupConflicts().byCourse[course.code] || []).filter(w => w.scope !== 'PREREQ_SEMESTER' && w.scope !== 'ENGLISH_SEM7');
           if (ws.length) {
             extraHtml += `<div class="tt-conflict-box">⚠️ ${escapeWarningHtml(ws[0].message)}</div>`;
           }
@@ -8775,7 +8826,7 @@
                      draggable="true"
                      data-drag-code="${escapeHtml(course.code)}"
                      style="--chip-color: ${isFailed ? 'var(--danger)' : catMeta.color}"
-                     title="${isFailed ? 'Rớt môn (< 4.0) · ' : ''}Mã HP: ${escapeHtml(course.code)} (${course.credits} TC, ${course.optionalPlanner ? 'Anh văn tùy chọn' : 'tự chọn'}) - Chưa xếp vào học kỳ; trạng thái và điểm được giữ nguyên">
+                     title="${isFailed ? 'Rớt môn (< 5.0) · ' : ''}Mã HP: ${escapeHtml(course.code)} (${course.credits} TC, ${course.optionalPlanner ? 'Anh văn tùy chọn' : 'tự chọn'}) - Chưa xếp vào học kỳ; trạng thái và điểm được giữ nguyên">
                   <span class="kanban-chip-name">${statusSymbol} ${escapeHtml(course.name)}</span>
                   <span class="kanban-chip-tc mono">${course.credits} TC</span>
                 </div>
@@ -8810,19 +8861,21 @@
         }, 0);
         const isPostGradEmpty = !isSummer && forecast.finishTerm !== null && sem > forecast.finishTerm && totalTc === 0;
         const isOverload = totalTc > maxTc;
-        const isUnderload = !isSummer && !isPostGradEmpty && sem < forecast.lastActiveMain && (forecast.finishTerm === null || sem < forecast.finishTerm) && totalTc < MIN_SEMESTER_CREDITS;
+        const isSevereUnderload = !isSummer && !isPostGradEmpty && Array.isArray(forecast.academicWarningTerms) && forecast.academicWarningTerms.includes(sem);
+        const isUnderload = !isSummer && !isPostGradEmpty && !isSevereUnderload && sem < forecast.lastActiveMain && (forecast.finishTerm === null || sem < forecast.finishTerm) && totalTc < MIN_SEMESTER_CREDITS;
         const semConflicts = groupAnalysis.bySemester[sem] || [];
         const hasGroupConflict = semConflicts.length > 0;
-        const conflictCodesInSem = new Set(semConflicts.flatMap(w => w.codes));
+        const conflictCodesInSem = new Set(semConflicts.filter(w => w.scope !== 'ENGLISH_SEM7').flatMap(w => w.codes));
 
         html += `
-          <div class="sem-column ${isSummer ? 'summer-col' : ''} ${isPostGradEmpty ? 'post-grad-col' : ''} ${isOverload ? 'overload' : (isUnderload ? 'underload' : '')}${hasGroupConflict ? ' group-conflict' : ''}"
+          <div class="sem-column ${isSummer ? 'summer-col' : ''} ${isPostGradEmpty ? 'post-grad-col' : ''} ${(isOverload || isSevereUnderload) ? 'overload' : (isUnderload ? 'underload' : '')}${hasGroupConflict ? ' group-conflict' : ''}"
                data-sem-col="${sem}">
             <div class="sem-col-header">
               <div class="sem-col-title">
                 <span>${isSummer ? `☀️ ${SUMMER_META[sem].short}` : `Học kỳ ${sem}`}</span>
                 ${hasGroupConflict ? `<span title="${escapeWarningHtml(semConflicts.map(w => w.message).join(' | '))}" style="color:var(--danger)">🚫</span>` : ''}
                 ${isOverload ? `<span title="Vượt trần ${maxTc} TC (${isSummer ? 'Học kỳ hè' : 'Học kỳ chính'} - Điều 7.2 QĐ 1175)!" style="color:var(--danger)">⚠️</span>` : ''}
+                ${isSevereUnderload ? `<span title="Dưới 7 TC: Nguy cơ Cảnh báo học tập (Điều 16.1a QĐ 1175, trừ khi đã tích lũy ≥ 130 TC)!" style="color:var(--danger)">🚨</span>` : ''}
                 ${isUnderload ? `<span title="Dưới mức tối thiểu ${MIN_SEMESTER_CREDITS} TC/kỳ chính (Điều 7.2 QĐ 1175)" style="color:var(--accent-gold)">⚠️</span>` : ''}
               </div>
               <span class="sem-tc-pill mono" title="${isSummer ? 'Trần học kỳ hè: tối đa 12 TC (Điều 7.2 QĐ 1175)' : 'Định mức kỳ chính hệ đại trà: 14–25 TC (Điều 7.2 QĐ 1175)'}">${totalTc} / ${maxTc} TC</span>
@@ -8849,7 +8902,7 @@
                        draggable="true"
                        data-drag-code="${escapeHtml(c.code)}"
                        style="--chip-color: ${chipConflict || isFailed ? 'var(--danger)' : catMeta.color}"
-                       title="${chipConflict ? `⚠️ CẢNH BÁO: ${escapeHtml(chipWarnings)} • ` : ''}${isFailed ? 'Rớt môn (< 4.0) · ' : ''}Mã HP: ${escapeHtml(c.code)} (${c.credits} TC, ${effType === 'BB' ? 'bắt buộc' : (effType === 'TC' ? 'tự chọn' : 'điều kiện')}) - Kéo thả sang kỳ khác hoặc bấm để chỉnh">
+                       title="${chipConflict ? `⚠️ CẢNH BÁO: ${escapeHtml(chipWarnings)} • ` : ''}${isFailed ? 'Rớt môn (< 5.0) · ' : ''}Mã HP: ${escapeHtml(c.code)} (${c.credits} TC, ${effType === 'BB' ? 'bắt buộc' : (effType === 'TC' ? 'tự chọn' : 'điều kiện')}) - Kéo thả sang kỳ khác hoặc bấm để chỉnh">
                     <span class="kanban-chip-name">${chipConflict ? '⚠️ ' : ''}${statusSymbol} ${escapeHtml(c.name)}</span>
                     <span class="kanban-chip-tc mono">${effType === 'TC' ? 'TC · ' : ''}${c.credits} TC</span>
                   </div>
@@ -9278,9 +9331,9 @@
       const calcNeed = target => Math.max(0, (target - currentContrib) / finalWeight);
 
       const formatNeed = val => val > 10 ? '>10' : val.toFixed(1);
-      document.getElementById('needForD').textContent = formatNeed(calcNeed(4.0));
-      document.getElementById('needForB').textContent = formatNeed(calcNeed(7.0));
-      document.getElementById('needForA').textContent = formatNeed(calcNeed(8.5));
+      document.getElementById('needForD').textContent = formatNeed(calcNeed(5.0));
+      document.getElementById('needForB').textContent = formatNeed(calcNeed(8.0));
+      document.getElementById('needForA').textContent = formatNeed(calcNeed(9.0));
 
       // 3. Tuition Fee Estimator (F-13)
       const tuiTc = parseInt(document.getElementById('rngTuitionTc').value, 10) || 18;
@@ -9447,7 +9500,8 @@
 
       const sName = appState.studentName || 'Sinh viên K2025';
       const sMssv = appState.studentMssv || 'Chưa cập nhật';
-      summaryEl.textContent = `Họ tên: ${sName} | MSSV: ${sMssv} | Chuyên ngành: ${SPEC_NAMES[appState.selectedSpec] || appState.selectedSpec} | Tín chỉ tích lũy: ${metrics.earnedCredits}/138 TC | GPA hệ 4: ${metrics.gpa4.toFixed(2)} (${metrics.rank})`;
+      const avgNote = metrics.avgGradedCredits > metrics.gradedCredits ? ` | ĐTB chung: ${metrics.avg10.toFixed(2)}/10` : '';
+      summaryEl.textContent = `Họ tên: ${sName} | MSSV: ${sMssv} | Chuyên ngành: ${SPEC_NAMES[appState.selectedSpec] || appState.selectedSpec} | Tín chỉ tích lũy: ${metrics.earnedCredits}/138 TC | ĐTBTL: ${metrics.gpa10.toFixed(2)}/10 (${metrics.rank}) | GPA hệ 4: ${metrics.gpa4.toFixed(2)}${avgNote}`;
 
       const courses = getAllActiveCourses();
       bodyEl.innerHTML = courses.map(c => {
@@ -9480,7 +9534,8 @@
       const metrics = calculateAcademicMetrics();
       const sName = appState.studentName || 'Sinh viên K2025';
       const sMssv = appState.studentMssv || 'Chưa cập nhật';
-      const summary = `Họ tên: ${sName} | MSSV: ${sMssv} | Chuyên ngành: ${SPEC_NAMES[appState.selectedSpec] || appState.selectedSpec} | Tín chỉ tích lũy: ${metrics.earnedCredits}/138 TC | GPA hệ 4: ${metrics.gpa4.toFixed(2)} (${metrics.rank})`;
+      const avgNote = metrics.avgGradedCredits > metrics.gradedCredits ? ` | ĐTB chung: ${metrics.avg10.toFixed(2)}/10` : '';
+      const summary = `Họ tên: ${sName} | MSSV: ${sMssv} | Chuyên ngành: ${SPEC_NAMES[appState.selectedSpec] || appState.selectedSpec} | Tín chỉ tích lũy: ${metrics.earnedCredits}/138 TC | ĐTBTL: ${metrics.gpa10.toFixed(2)}/10 (${metrics.rank}) | GPA hệ 4: ${metrics.gpa4.toFixed(2)}${avgNote}`;
       const rows = getAllActiveCourses().map(course => {
         const record = getCourseRecord(course);
         const category = CATEGORY_META[course.category] || CATEGORY_META.DAI_CUONG;
